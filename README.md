@@ -125,19 +125,18 @@ Monolithic deployment with secure database and ML model integration
 - Git
 - (Optional) Docker
 
-### Setup
-
-```bash
-git clone <repository-link>
-cd TextMorph
-pip install -r requirements.txt
-Environment Setup
-
-Create .env file:
-
-JWT_SECRET_KEY=your_secret_key
-SMTP_EMAIL=your_email
-SMTP_PASS=your_password
+ 📥 Installation Steps
+1. Clone the Repository
+Download the project from the provided repository link
+Navigate into the project directory (TextMorph)
+2. Install Requirements
+Install all required dependencies listed in the project
+Ensures smooth execution of the application
+3. Environment Configuration
+Create a .env file in the root directory and add the following:
+JWT_SECRET_KEY → Secret key for authentication
+SMTP_EMAIL → Email used for sending notifications
+SMTP_PASS → Password or app password for the email
 Run Application
 streamlit run app.py
 📝 Usage Guide
