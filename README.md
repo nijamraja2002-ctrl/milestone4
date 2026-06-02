@@ -10,7 +10,7 @@ Transforming complex content into clear, concise, and accessible communication.
 
 | Category | Link |
 |----------|------|
-| 📽️ Demo Video | Coming Soon |
+| 📽️ Demo Video | https://drive.google.com/file/d/11BptchXlwkf57GmHGy3VI_m-XZZkZXcp/view?usp=sharing |
 | 🧩 Source Code | This Repository |
 | 🐳 Docker Support | Yes |
 | 🧠 AI Models | Pegasus · BART · FLAN-T5 |
